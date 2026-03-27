@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 100" width="320" height="100">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;600&amp;display=swap');
+    </style>
+  </defs>
+
+  <!-- Geometric mark: perspective room corner / interior space symbol -->
+  <!-- Outer square frame -->
+  <rect x="8" y="10" width="52" height="52" fill="none" stroke="#9E7C52" stroke-width="1.5"/>
+  <!-- Inner perspective lines suggesting a room corner -->
+  <line x1="8"  y1="10" x2="22" y2="24" stroke="#9E7C52" stroke-width="1"/>
+  <line x1="60" y1="10" x2="46" y2="24" stroke="#9E7C52" stroke-width="1"/>
+  <line x1="60" y1="62" x2="46" y2="48" stroke="#9E7C52" stroke-width="1"/>
+  <line x1="8"  y1="62" x2="22" y2="48" stroke="#9E7C52" stroke-width="1"/>
+  <!-- Inner room rectangle -->
+  <rect x="22" y="24" width="24" height="24" fill="#9E7C52" opacity="0.18"/>
+  <rect x="22" y="24" width="24" height="24" fill="none" stroke="#9E7C52" stroke-width="1"/>
+  <!-- Small center accent dot -->
+  <circle cx="34" cy="36" r="2.5" fill="#9E7C52"/>
+
+  <!-- QM text -->
+  <text
+    x="76" y="52"
+    font-family="'Cormorant Garamond', Georgia, serif"
+    font-size="40"
+    font-weight="600"
+    letter-spacing="2"
+    fill="#1C1A18"
+  >QM</text>
+
+  <!-- Vertical divider -->
+  <line x1="152" y1="18" x2="152" y2="62" stroke="#9E7C52" stroke-width="1" opacity="0.6"/>
+
+  <!-- INTERIOR text -->
+  <text
+    x="162" y="40"
+    font-family="'DM Sans', Arial, sans-serif"
+    font-size="10.5"
+    font-weight="400"
+    letter-spacing="4"
+    fill="#1C1A18"
+  >INTERIOR</text>
+
+  <!-- DESIGN text -->
+  <text
+    x="162" y="57"
+    font-family="'DM Sans', Arial, sans-serif"
+    font-size="10.5"
+    font-weight="300"
+    letter-spacing="5.5"
+    fill="#9E7C52"
+  >DESIGN</text>
+</svg>

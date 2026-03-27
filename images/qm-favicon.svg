@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Background -->
+  <rect width="64" height="64" fill="#1C1A18" rx="8"/>
+
+  <!-- Geometric room mark, scaled to fit -->
+  <rect x="8" y="8" width="28" height="28" fill="none" stroke="#9E7C52" stroke-width="1.5"/>
+  <line x1="8"  y1="8"  x2="15" y2="15" stroke="#9E7C52" stroke-width="1"/>
+  <line x1="36" y1="8"  x2="29" y2="15" stroke="#9E7C52" stroke-width="1"/>
+  <line x1="36" y1="36" x2="29" y2="29" stroke="#9E7C52" stroke-width="1"/>
+  <line x1="8"  y1="36" x2="15" y2="29" stroke="#9E7C52" stroke-width="1"/>
+  <rect x="15" y="15" width="14" height="14" fill="#9E7C52" opacity="0.2"/>
+  <rect x="15" y="15" width="14" height="14" fill="none" stroke="#9E7C52" stroke-width="1"/>
+  <circle cx="22" cy="22" r="2" fill="#9E7C52"/>
+
+  <!-- QM letters bottom right -->
+  <text
+    x="36" y="58"
+    font-family="Georgia, serif"
+    font-size="22"
+    font-weight="bold"
+    fill="#FAF8F4"
+    letter-spacing="1"
+  >QM</text>
+</svg>
